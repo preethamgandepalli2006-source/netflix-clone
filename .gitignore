@@ -1,0 +1,9 @@
+node_modules/
+.env
+database/*.db
+database/*.db-shm
+database/*.db-wal
+frontend/uploads/avatars/*
+!frontend/uploads/.gitkeep
+*.log
+.DS_Store

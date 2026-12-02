@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streamora - Unlimited movies, TV shows, anime and more</title>
+    <meta name="description" content="Stream movies, TV shows, web series and anime on Streamora. Start free, upgrade anytime, cancel anytime.">
+    <link rel="icon" href="//assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/landing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <nav class="navbar">
+            <a class="logo" href="/"><img src="//assets/images/logo.svg" alt="Streamora" width="170" height="39"></a>
+            <div class="nav-actions">
+                <div class="lang-selector">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="white" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8 15.5C12.1421 15.5 15.5 12.1421 15.5 8C15.5 3.85786 12.1421 0.5 8 0.5C3.85786 0.5 0.5 3.85786 0.5 8C0.5 12.1421 3.85786 15.5 8 15.5ZM8 14C11.3137 14 14 11.3137 14 8C14 4.68629 11.3137 2 8 2C4.68629 2 2 4.68629 2 8C2 11.3137 4.68629 14 8 14ZM8.5 3H7.5V13H8.5V3ZM4.5 7.5H11.5V8.5H4.5V7.5Z"/>
+                    </svg>
+                    <select>
+                        <option value="en">English</option>
+                    </select>
+                </div>
+                <a href="/login" class="btn-signin" id="signin">Sign In</a>
+            </div>
+        </nav>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Unlimited movies, TV shows, and more</h1>
+            <p class="hero-subtitle">Watch anywhere. Cancel anytime.</p>
+            <p class="hero-text">Ready to watch? Enter your email to create your free account.</p>
+            
+            <form class="email-form" id="hero-form">
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder=" ">
+                    <label for="email">Email address</label>
+                </div>
+                <button type="submit" class="btn-get-started">
+                    Get Started 
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 18L15 12L9 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </header>
+
+    <!-- Feature: TV -->
+    <section class="feature-section">
+        <div class="feature-container">
+            <div class="feature-text">
+                <h2>Enjoy on your TV</h2>
+                <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+            </div>
+            <div class="feature-image">
+                <img src="/assets/images/tv.png" alt="TV">
+                <div class="feature-video feature-video-tv">
+                    <img src="/assets/images/tv_video_placeholder.png" alt="Video">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Download -->
+    <section class="feature-section flipped">
+        <div class="feature-container">
+            <div class="feature-text">
+                <h2>Download your shows to watch offline</h2>
+                <p>Save your favorites easily and always have something to watch.</p>
+            </div>
+            <div class="feature-image">
+                <img src="/assets/images/mobile.png" alt="Mobile">
+                <div class="download-card">
+                    <img src="/assets/images/boxshot.png" alt="Boxshot" class="boxshot">
+                    <div class="download-info">
+                        <div class="download-title">Neon Harbor</div>
+                        <div class="download-status">Downloading...</div>
+                    </div>
+                    <div class="download-icon">
+                        <!-- Loading icon placeholder -->
+                        <div style="width: 48px; height: 48px; border: 4px solid #fff; border-top: 4px solid #0071eb; border-radius: 50%; animation: spin 2s linear infinite;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Watch Everywhere -->
+    <section class="feature-section">
+        <div class="feature-container">
+            <div class="feature-text">
+                <h2>Watch everywhere</h2>
+                <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+            </div>
+            <div class="feature-image">
+                <img src="/assets/images/device_pile.png" alt="Devices">
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Kids -->
+    <section class="feature-section flipped">
+        <div class="feature-container">
+            <div class="feature-text">
+                <h2>Create profiles for kids</h2>
+                <p>Send kids on adventures with their favorite characters in a space made just for them—free with your membership.</p>
+            </div>
+            <div class="feature-image">
+                <img src="/assets/images/kids.png" alt="Kids">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="plans-strip" id="plans-strip" aria-label="Plans" hidden><h2>Choose your plan</h2><p class="plans-sub">Start free. Upgrade for more titles, sharper video and more screens.</p><div class="plans-row" id="plans-row"></div></section>
+
+    <section class="faq-section" id="faq">
+        <div class="faq-container">
+            <h2>Frequently Asked Questions</h2>
+            <ul class="faq-list">
+                <li class="faq-item">
+                    <button class="faq-question">
+                        What is Streamora?
+                        <svg class="icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <span>Streamora is a streaming service with movies, TV shows, web series and anime on your phone, tablet, laptop and TV.<br><br>Start with a free plan, then upgrade whenever you want more titles, HD or 4K video and more screens.</span>
+                    </div>
+                </li>
+                <li class="faq-item">
+                    <button class="faq-question">
+                        How much does Streamora cost?
+                        <svg class="icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <span>Streamora has a Free plan and three paid plans - Basic, Standard and Premium - starting at ₹149 a month. No contracts and no hidden fees. See the plans above for current prices.</span>
+                    </div>
+                </li>
+                <li class="faq-item">
+                    <button class="faq-question">
+                        Where can I watch?
+                        <svg class="icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <span>Watch on the web from any modern browser on your phone, tablet, laptop or TV browser. Sign in with your Streamora account and pick up where you left off on any device.</span>
+                    </div>
+                </li>
+                <li class="faq-item">
+                    <button class="faq-question">
+                        How do I cancel?
+                        <svg class="icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <span>Streamora is flexible. Cancel online in two clicks from the Subscription page. You keep access until the end of the period you paid for.</span>
+                    </div>
+                </li>
+                <li class="faq-item">
+                    <button class="faq-question">
+                        What can I watch on Streamora?
+                        <svg class="icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <span>Browse a growing library of movies, TV shows, web series, Korean dramas and anime, with metadata from TMDB. Titles with a licensed stream play in the built-in player; others show their official trailer.</span>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="faq-cta">
+                <p>Ready to watch? Enter your email to create your free account.</p>
+                <form class="email-form" id="faq-form">
+                    <div class="input-group">
+                        <input type="email" id="faq-email" required placeholder=" ">
+                        <label for="faq-email">Email address</label>
+                    </div>
+                    <button type="submit" class="btn-get-started">
+                        Get Started 
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18L15 12L9 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-top">Questions? Visit the <a href="/help">Help Center</a> or <a href="/contact">contact us</a>.</p>
+            <div class="footer-links">
+                <a href="#faq">FAQ</a>
+                <a href="/help">Help Center</a>
+                <a href="/account">Account</a>
+                <a href="/plans">Plans</a>
+                <a href="/terms">Terms of Use</a>
+                <a href="/privacy">Privacy</a>
+                <a href="/privacy#cookies">Cookie Preferences</a>
+                <a href="/contact">Contact Us</a>
+            </div>
+            <div class="lang-selector">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="white" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 15.5C12.1421 15.5 15.5 12.1421 15.5 8C15.5 3.85786 12.1421 0.5 8 0.5C3.85786 0.5 0.5 3.85786 0.5 8C0.5 12.1421 3.85786 15.5 8 15.5ZM8 14C11.3137 14 14 11.3137 14 8C14 4.68629 11.3137 2 8 2C4.68629 2 2 4.68629 2 8C2 11.3137 4.68629 14 8 14ZM8.5 3H7.5V13H8.5V3ZM4.5 7.5H11.5V8.5H4.5V7.5Z"/>
+                </svg>
+                <select>
+                    <option value="en">English</option>
+                </select>
+            </div>
+            <p class="footer-country">Streamora India</p>
+        </div>
+    </footer>
+
+    <script src="/js/landing.js" defer></script>
+</body>
+</html>

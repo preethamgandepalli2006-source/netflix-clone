@@ -1,0 +1,103 @@
+/* Streamora - OTT layer: real artwork only, hover previews, provider chooser, search overlay, cinematic hero. Loaded after app.css. */
+
+/* ---------- artwork: never generated; a title without an image gets a plain neutral tile ---------- */
+.no-art{width:100%;height:100%;min-height:100%;display:grid;place-items:center;padding:14px;background:#1a1a22;color:#8a8a98;text-align:center;font-weight:700;font-size:.85rem;line-height:1.25;border:1px solid #262630;border-radius:inherit}
+.no-art span{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.detail-poster .no-art{aspect-ratio:2/3}
+
+/* ---------- cards ---------- */
+.card-poster{transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s,outline-color .2s;outline:2px solid transparent}
+.card:hover .card-poster,.card:focus-within .card-poster{transform:scale(1.04);box-shadow:0 12px 32px #000c;outline-color:#ffffff33}
+.card-poster img{transition:opacity .35s}
+.card-poster img[loading]{background:#17171e}
+
+/* ---------- hover preview (desktop) ---------- */
+.preview{position:fixed;z-index:120;background:#181820;border:1px solid #ffffff1f;border-radius:12px;overflow:hidden;box-shadow:0 24px 70px #000e;opacity:0;transform:scale(.92);transform-origin:center;transition:opacity .16s ease,transform .18s cubic-bezier(.2,.7,.2,1)}
+.preview.on{opacity:1;transform:scale(1)}
+.pv-media{position:relative;aspect-ratio:16/9;background:#111}
+.pv-media img{width:100%;height:100%;object-fit:cover}
+.pv-media::after{content:"";position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(transparent,#181820)}
+.pv-title{position:absolute;left:14px;bottom:8px;z-index:2;font-size:1.05rem;font-weight:800;text-shadow:0 2px 10px #000;padding-right:14px}
+.pv-body{padding:10px 14px 14px;display:grid;gap:8px}
+.pv-body .actions{display:flex;align-items:center;gap:8px}
+.pv-body .round{width:34px;height:34px;display:inline-grid;place-items:center;border-radius:50%;border:2px solid #ffffff66;background:#2a2a35;font-size:.9rem}
+.pv-body .round.primary{background:#fff;color:#000;border-color:#fff}
+.pv-body .round:hover{border-color:#fff}
+.pv-on{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;margin-left:auto}
+.pv-ov{font-size:.8rem;color:#c9c9d4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag{font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:999px;background:#ffffff1f;margin-left:auto}.tag.ok{background:#14532d;color:#bbf7d0}
+@media (hover:none),(max-width:900px){.preview{display:none!important}}
+
+/* ---------- provider logos + "where to watch" ---------- */
+.logos{display:inline-flex;gap:4px;vertical-align:middle}
+.logos img,.logo-txt{width:24px;height:24px;border-radius:6px;object-fit:cover;background:#2a2a35}
+.logo-txt{display:inline-grid;place-items:center;font-size:.62rem;font-weight:800;text-transform:uppercase;color:#ddd}
+.logo-txt.lg{width:40px;height:40px;font-size:.8rem;border-radius:9px}
+.on-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}
+.offer-group{margin:12px 0}.offer-group h3{font-size:.95rem;color:#d7d7e0;margin-bottom:8px}
+.offers{list-style:none;display:grid;gap:8px}
+.offer{display:flex;align-items:center;gap:12px;background:#1b1b24;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.offer img{width:40px;height:40px;border-radius:9px;object-fit:cover}
+.offer strong{display:block}.offer small{display:block}
+.attr{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.block.where,.block.license{margin-top:26px}
+.license p{max-width:70ch}
+
+/* ---------- cinematic hero ---------- */
+.hero{isolation:isolate}
+.hero .slide{opacity:0;transition:opacity .9s ease;position:absolute;inset:0;pointer-events:none}
+.hero .slide.on{opacity:1;pointer-events:auto}
+.hero .slide .hero-bg{transform:scale(1.06);transition:transform 9s ease-out}
+.hero .slide.on .hero-bg{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0fe6 0%,#0b0b0f99 32%,transparent 62%),linear-gradient(0deg,var(--bg) 2%,transparent 38%);z-index:1;pointer-events:none}
+.hero .hero-in{z-index:3;animation:heroin .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes heroin{from{opacity:0;transform:translateY(18px)}}
+.hero-on{display:flex;align-items:center;gap:8px;margin:0 0 14px;color:#e4e4ec;font-size:.9rem}
+.hero-on .logos img,.hero-on .logo-txt{width:28px;height:28px}
+.hero .dots{z-index:4}
+.hero-flat{display:grid;place-items:center;min-height:300px}
+
+/* ---------- search overlay ---------- */
+.search-ov{position:fixed;inset:0;z-index:180;background:#07070bf2;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:auto;opacity:0;transition:opacity .2s}
+.search-ov.on{opacity:1}
+.so-in{max-width:1180px;margin:0 auto;padding:clamp(16px,4vh,48px) var(--pad) 48px}
+.so-bar{display:flex;align-items:center;gap:12px;border-bottom:2px solid #ffffff55;padding:6px 2px}
+.so-bar:focus-within{border-color:#fff}
+.so-bar svg{font-size:1.5rem;color:#bbb;flex:none}
+.so-bar input{flex:1;min-width:0;background:none;border:0;outline:0;font-size:clamp(1.3rem,3.6vw,2.2rem);font-weight:700;padding:8px 0}
+.so-bar input::-webkit-search-cancel-button{display:none}
+.so-x{font-size:1.4rem;padding:8px;border-radius:50%}.so-x:hover{background:#ffffff1a}
+.so-hint{margin:18px 0 6px;color:var(--muted);font-size:.9rem}
+.so-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.so-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(108px,15vw,170px),1fr));gap:14px 10px;margin-top:18px}
+.so-grid .card{width:auto}
+.so-more{display:flex;justify-content:center;margin-top:22px}
+.nav-search #searchform{display:none}
+.nav-search .icon-btn{width:40px;height:40px}
+
+/* ---------- player extras ---------- */
+.p-license{position:absolute;left:var(--pad);right:var(--pad);top:70px;z-index:4;max-width:560px;background:#000c;border:1px solid #ffffff2a;border-radius:10px;padding:10px 14px;font-size:.8rem;color:#d8d8e2;transition:opacity .4s}
+.p-license a{text-decoration:underline}
+.player.idle .p-license{opacity:0}
+.p-where{display:grid;gap:10px;max-width:560px;margin:0 auto;text-align:left}
+.p-gate .offers{text-align:left;width:min(560px,92vw)}
+.p-note{margin-top:10px;color:var(--muted)}
+.p-screen .p-stack{display:grid;gap:26px;justify-items:center;align-content:start;width:100%;height:100%;overflow:auto;padding:84px 16px 32px;z-index:2}
+.p-screen .p-stack .p-gate{padding:0}
+.p-trailer .tr-label{display:inline-block;background:#ffffff1f;border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:700;margin-bottom:8px}
+
+/* ---------- misc ---------- */
+.nowrap{white-space:nowrap}
+.card-poster .no-art{position:absolute;inset:0}
+@media (max-width:700px){
+  .hero::after{background:linear-gradient(0deg,var(--bg) 4%,#0b0b0f99 45%,#0b0b0f55 100%)}
+  .offer{flex-wrap:wrap}.offer .btn{width:100%}
+  .so-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.hero .slide,.hero .slide .hero-bg,.hero .hero-in,.preview,.card-poster{transition:none;animation:none}}
+
+/* detail poster wrapper (img or neutral tile) */
+.detail-poster{overflow:hidden}
+.detail-poster img{width:100%;height:100%;object-fit:cover;border-radius:12px;display:block}
+.btn[disabled]{opacity:.7;cursor:not-allowed}
+.player.idle .p-license{opacity:0;pointer-events:none}

@@ -1,11 +1,11 @@
 {
   "name": "streamora-ott-platform",
   "version": "1.0.0",
-  "description": "Streamora - a Netflix-inspired OTT streaming platform (Node.js, Express, SQLite, TMDB, Razorpay test mode)",
+  "description": "Streamora - an independent educational OTT streaming platform",
   "main": "backend/server.js",
   "private": true,
   "engines": {
-    "node": ">=18.17"
+    "node": "22.x"
   },
   "scripts": {
     "start": "node backend/server.js",

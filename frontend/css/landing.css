@@ -1,6 +1,6 @@
-:root {
+﻿:root {
     --bg-color: #000000;
-    --primary-red: #E50914;
+    --primary-red: #d93655;
     --primary-red-hover: #C11119;
     --text-white: #FFFFFF;
     --text-gray: #B3B3B3;
@@ -38,7 +38,7 @@ a {
     position: relative;
     height: 100vh;
     min-height: 700px;
-    background-image: url('/assets/images/hero_bg.png');
+    background-image: url('../assets/images/hero_bg.png');
     background-size: cover;
     background-position: center;
     border-bottom: 8px solid #232323;
@@ -568,6 +568,8 @@ a {
 .plan-tile{background:linear-gradient(160deg,#1c1c22,#0d0d10);border:1px solid #333;border-radius:14px;padding:22px;text-align:left}
 .plan-tile h3{font-size:1.1rem}.plan-tile .p{font-size:1.8rem;font-weight:900;margin:8px 0}.plan-tile .p small{font-size:.85rem;color:#b3b3b3;font-weight:400}
 .plan-tile ul{list-style:none;color:#cfcfd8;font-size:.9rem;display:grid;gap:6px}
-.btn-cta-wide{display:inline-block;margin-top:28px;background:#e50914;padding:14px 30px;border-radius:6px;font-weight:700;font-size:1.1rem}
+.btn-cta-wide{display:inline-block;margin-top:28px;background:#d93655;padding:14px 30px;border-radius:6px;font-weight:700;font-size:1.1rem}
 .btn-cta-wide:hover{background:#c11119}
 @media (max-width:600px){.hero-title{font-size:2rem}.hero-subtitle{font-size:1.1rem}.btn-get-started{width:100%;justify-content:center}}
+
+
